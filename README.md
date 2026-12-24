@@ -1,147 +1,35 @@
-<h1 align="center">Hi 👋 I'm Ankit Singh</h1>
-<h3 align="center">AI Engineer · Full Stack Developer</h3>
+<p align="center"><a href="https://codeantik.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scenes/hero-still.webp"><source media="(max-width: 640px)" srcset="assets/scenes/hero-m.webp"><img src="assets/scenes/hero.webp" width="100%" align="top" alt="Ankit Singh, Lead Full Stack AI Engineer. I build reliable production systems. A mystic in a top hat tips his hat and a storm of cards bursts out."></picture></a><picture><source media="(max-width: 640px)" srcset="assets/phone/intro.svg"><img src="assets/desktop/intro.svg" width="100%" align="top" alt="3.5+ years across backend, frontend and AI. I plan it, build it, ship it, and stay to keep it running."></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/sheet.svg"><img src="assets/desktop/sheet.svg" width="100%" align="top" alt="Character sheet: Lead AI Engineer and Full Stack Developer at Innowhyte, from Ambikapur, India"></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/band.svg"><img src="assets/desktop/band.svg" width="100%" align="top" alt="Current focus: production agentic AI systems, multi-agent orchestration with LangGraph, RAG and hybrid vector search, scalable full stack SaaS"></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/h-arsenal.svg"><img src="assets/desktop/h-arsenal.svg" width="100%" align="top" alt="The arsenal"></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scenes/arsenal-still.webp"><source media="(max-width: 640px)" srcset="assets/scenes/arsenal-m.webp"><img src="assets/scenes/arsenal.webp" width="100%" align="top" alt="Tools orbiting a crimson moon"></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/tools.svg"><img src="assets/desktop/tools.svg" width="100%" align="top" alt="Languages, frontend, backend, data, cloud and AI tools, listed as text at the end of this page"></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/learning.svg"><img src="assets/desktop/learning.svg" width="100%" align="top" alt="Currently learning: Distributed Systems, AI System Design, Inference Engineering, AI Security"></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/h-deck.svg"><img src="assets/desktop/h-deck.svg" width="100%" align="top" alt="The deck"></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scenes/cyclone-still.webp"><source media="(max-width: 640px)" srcset="assets/scenes/cyclone-m.webp"><img src="assets/scenes/cyclone.webp" width="100%" align="top" alt="Seven project cards revolve, then erupt into a cyclone"></picture><!-- draw --><a href="https://github.com/codeantik/codeantik/issues/new?title=Draw+a+card&amp;body=Press+the+Create+button+below+and+the+card+turns.+You+do+not+need+to+write+anything."><picture><source media="(max-width: 640px)" srcset="assets/phone/draw-0.svg"><img src="assets/desktop/draw-0.svg" width="100%" align="top" alt="Draw a card: open an issue and this card turns for everyone"></picture></a><!-- /draw --><a href="https://nimecue.com"><picture><source media="(max-width: 640px)" srcset="assets/phone/p-0.svg"><img src="assets/desktop/p-0.svg" width="100%" align="top" alt="NimeCue: Semantic search over 2,500+ anime, re-ranked by an LLM, with a reason for every pick. Learns from your AniList history, and CI scores the retrieval weekly."></picture></a><a href="https://nimecue.com"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-live.svg"><img src="assets/desktop/b-live.svg" width="33.33%" align="top" alt="NimeCue: Live"></picture></a><a href="https://codeantik.com/projects/nimecue"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-story-2.svg"><img src="assets/desktop/b-story-2.svg" width="66.67%" align="top" alt="NimeCue: Story"></picture></a><a href="https://nocapz.fyi"><picture><source media="(max-width: 640px)" srcset="assets/phone/p-1.svg"><img src="assets/desktop/p-1.svg" width="100%" align="top" alt="NoCap: Give it a claim, article, link or image. It ranks sources by credibility and validates citations before you see a verdict."></picture></a><a href="https://nocapz.fyi"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-live.svg"><img src="assets/desktop/b-live.svg" width="33.33%" align="top" alt="NoCap: Live"></picture></a><a href="https://codeantik.com/projects/nocap"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-story-2.svg"><img src="assets/desktop/b-story-2.svg" width="66.67%" align="top" alt="NoCap: Story"></picture></a><a href="https://ai-research-copilot-five.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/p-2.svg"><img src="assets/desktop/p-2.svg" width="100%" align="top" alt="AI Research Copilot: Planner, researcher, analyst and quality check. Your objective steers every step, and the report streams in with its sources."></picture></a><a href="https://ai-research-copilot-five.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-live.svg"><img src="assets/desktop/b-live.svg" width="33.33%" align="top" alt="AI Research Copilot: Live"></picture></a><a href="https://github.com/codeantik/ai-research-copilot"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-code.svg"><img src="assets/desktop/b-code.svg" width="33.33%" align="top" alt="AI Research Copilot: Code"></picture></a><a href="https://codeantik.com/projects/ai-research-copilot"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-story.svg"><img src="assets/desktop/b-story.svg" width="33.34%" align="top" alt="AI Research Copilot: Story"></picture></a><a href="https://tabletalk-zeta.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/p-3.svg"><img src="assets/desktop/p-3.svg" width="100%" align="top" alt="TableTalk: Ask questions across related CSVs and get text, charts or tables. The model only writes SQL, which is validated first."></picture></a><a href="https://tabletalk-zeta.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-live.svg"><img src="assets/desktop/b-live.svg" width="33.33%" align="top" alt="TableTalk: Live"></picture></a><a href="https://github.com/codeantik/tabletalk"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-code.svg"><img src="assets/desktop/b-code.svg" width="33.33%" align="top" alt="TableTalk: Code"></picture></a><a href="https://codeantik.com/projects/tabletalk"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-story.svg"><img src="assets/desktop/b-story.svg" width="33.34%" align="top" alt="TableTalk: Story"></picture></a><a href="https://ai-social-content-agent.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/p-4.svg"><img src="assets/desktop/p-4.svg" width="100%" align="top" alt="AI Social Content Agent: A brief or a voice note becomes a caption and an image, ready to post, with fresh context from the web."></picture></a><a href="https://ai-social-content-agent.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-live.svg"><img src="assets/desktop/b-live.svg" width="33.33%" align="top" alt="AI Social Content Agent: Live"></picture></a><a href="https://github.com/codeantik/ai-social-content-agent"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-code.svg"><img src="assets/desktop/b-code.svg" width="33.33%" align="top" alt="AI Social Content Agent: Code"></picture></a><a href="https://codeantik.com/projects/ai-social-content-agent"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-story.svg"><img src="assets/desktop/b-story.svg" width="33.34%" align="top" alt="AI Social Content Agent: Story"></picture></a><a href="https://challenge-rewards-engine.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/p-5.svg"><img src="assets/desktop/p-5.svg" width="100%" align="top" alt="Challenge Rewards Engine: Tracks progress and streaks, and grants each reward exactly once, even when events repeat."></picture></a><a href="https://challenge-rewards-engine.vercel.app"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-live.svg"><img src="assets/desktop/b-live.svg" width="33.33%" align="top" alt="Challenge Rewards Engine: Live"></picture></a><a href="https://github.com/codeantik/challenge-rewards-engine"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-code.svg"><img src="assets/desktop/b-code.svg" width="33.33%" align="top" alt="Challenge Rewards Engine: Code"></picture></a><a href="https://codeantik.com/projects/challenge-rewards-engine"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-story.svg"><img src="assets/desktop/b-story.svg" width="33.34%" align="top" alt="Challenge Rewards Engine: Story"></picture></a><a href="https://my.neki.io/explore"><picture><source media="(max-width: 640px)" srcset="assets/phone/p-6.svg"><img src="assets/desktop/p-6.svg" width="100%" align="top" alt="Neki: Content platform for nonprofits, in production. Its LangGraph agent drafts on-brand posts from a hybrid-search knowledge base, survives image model failures, and publishes to Facebook, Instagram and LinkedIn. Three years in, mostly as sole owner."></picture></a><a href="https://my.neki.io/explore"><picture><source media="(max-width: 640px)" srcset="assets/phone/b-live-3.svg"><img src="assets/desktop/b-live-3.svg" width="100%" align="top" alt="Neki: Live"></picture></a><picture><source media="(max-width: 640px)" srcset="assets/phone/h-relics.svg"><img src="assets/desktop/h-relics.svg" width="100%" align="top" alt="Relics"></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scenes/treasure-still.webp"><source media="(max-width: 640px)" srcset="assets/scenes/treasure-m.webp"><img src="assets/scenes/treasure.webp" width="100%" align="top" alt="A trophy, a crimson gem that bursts and heals, and an hourglass"></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/relics.svg"><img src="assets/desktop/relics.svg" width="100%" align="top" alt="Meta Hacker Cup Round 1 qualifier. 2,000+ problems solved. 3.5+ years shipping products. The city I built: 2,080 contributions in a year."></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/scenes/flight-still.webp"><source media="(max-width: 640px)" srcset="assets/scenes/flight-m.webp"><img src="assets/scenes/flight.webp" width="100%" align="top" alt="A flight through a city built from a year of daily contributions"></picture><picture><source media="(max-width: 640px)" srcset="assets/phone/moons.svg"><img src="assets/desktop/moons.svg" width="100%" align="top" alt="Contributions by month in 2026, drawn as twelve moons"></picture><a href="https://codeantik.com"><picture><source media="(max-width: 640px)" srcset="assets/phone/l-site.svg"><img src="assets/desktop/l-site.svg" width="20%" align="top" alt="codeantik.com"></picture></a><a href="https://codeantik.com/Ankit_Singh_Resume.pdf"><picture><source media="(max-width: 640px)" srcset="assets/phone/l-resume.svg"><img src="assets/desktop/l-resume.svg" width="20%" align="top" alt="Resume"></picture></a><a href="https://www.linkedin.com/in/codeantik"><picture><source media="(max-width: 640px)" srcset="assets/phone/l-linkedin.svg"><img src="assets/desktop/l-linkedin.svg" width="20%" align="top" alt="LinkedIn"></picture></a><a href="https://leetcode.com/codeantik_099"><picture><source media="(max-width: 640px)" srcset="assets/phone/l-leetcode.svg"><img src="assets/desktop/l-leetcode.svg" width="20%" align="top" alt="LeetCode"></picture></a><a href="mailto:ankitsinankitsin888000@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/phone/l-email.svg"><img src="assets/desktop/l-email.svg" width="20%" align="top" alt="Email"></picture></a></p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=codeantik&label=Profile%20views&color=0e75b6&style=flat" alt="codeantik" />
-  <img src="https://img.shields.io/github/followers/codeantik?label=Followers&style=flat&color=0e75b6" alt="followers" />
-</p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=codeantik&style=flat-square&color=b8102c&label=visitors" alt="Visitor count"></p>
 
----
+<details>
+<summary>Read this page as text</summary>
 
-## 👨‍💻 About Me
+**3.5+ years across backend, frontend and AI. I plan it, build it, ship it, and stay to keep it running.**
 
-- 🤖 Building production **Agentic AI** systems — LangGraph agents, RAG pipelines, pgvector, multi-agent orchestration
-- 💻 3.5+ years shipping full-stack web applications end-to-end — architecture → development → AWS deployment
-- 🏆 **Meta Hacker Cup Round 1 Qualifier** · 2000+ competitive programming problems solved
-- 🌍 Based in Ambikapur, Chhattisgarh, India
+- **Origin: Two thousand riddles.** I studied computer science at Lovely Professional University and solved more than 2,000 coding problems along the way. Then came Signzy, where I cut the average deployment time by 30%.
+- **Training arc: Three years inside Neki.** There were two developers, and I was one of them. Within four months I had delivered half of Phase 2. After that I architected the multi-tenant platform and, mostly as sole owner, carried it from a plan to production.
+- **Current arc: Answers that hold up.** At Innowhyte I lead development of an AI-powered tax and finance platform. A confident guess is worthless there, so every answer has to be grounded and verifiable.
 
----
+**Tools:** TypeScript, JavaScript, Python, Java, C++ · React, Next.js, Tailwind CSS, Redux · Node.js, Express, FastAPI · PostgreSQL, MongoDB, MySQL, pgvector, FAISS · LangGraph, LangChain, LangSmith, MCP, OpenAI and Claude APIs · AWS, Azure, Docker, Kubernetes, Jenkins
 
-## 🌐 Connect With Me
+**Currently learning**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/codeantik)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitsinankitsin888000@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-F79F1B?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/codeantik_099)
+- **Distributed Systems:** How does a system stay correct when parts of it fail?
+- **AI System Design:** What has to surround a model before people can rely on it?
+- **Inference Engineering:** Where do the milliseconds and the money go when a model answers?
+- **AI Security:** How do you trust an agent that reads untrusted text?
 
----
+**Projects**
 
-## 🛠 Tech Stack
+- **NimeCue:** Semantic search over 2,500+ anime, re-ranked by an LLM, with a reason for every pick. Learns from your AniList history, and CI scores the retrieval weekly. [Live](https://nimecue.com) · [Story](https://codeantik.com/projects/nimecue)
+- **NoCap:** Give it a claim, article, link or image. It ranks sources by credibility and validates citations before you see a verdict. [Live](https://nocapz.fyi) · [Story](https://codeantik.com/projects/nocap)
+- **AI Research Copilot:** Planner, researcher, analyst and quality check. Your objective steers every step, and the report streams in with its sources. [Live](https://ai-research-copilot-five.vercel.app) · [Code](https://github.com/codeantik/ai-research-copilot) · [Story](https://codeantik.com/projects/ai-research-copilot)
+- **TableTalk:** Ask questions across related CSVs and get text, charts or tables. The model only writes SQL, which is validated first. [Live](https://tabletalk-zeta.vercel.app) · [Code](https://github.com/codeantik/tabletalk) · [Story](https://codeantik.com/projects/tabletalk)
+- **AI Social Content Agent:** A brief or a voice note becomes a caption and an image, ready to post, with fresh context from the web. [Live](https://ai-social-content-agent.vercel.app) · [Code](https://github.com/codeantik/ai-social-content-agent) · [Story](https://codeantik.com/projects/ai-social-content-agent)
+- **Challenge Rewards Engine:** Tracks progress and streaks, and grants each reward exactly once, even when events repeat. [Live](https://challenge-rewards-engine.vercel.app) · [Code](https://github.com/codeantik/challenge-rewards-engine) · [Story](https://codeantik.com/projects/challenge-rewards-engine)
+- **Neki:** Content platform for nonprofits, in production. Its LangGraph agent drafts on-brand posts from a hybrid-search knowledge base, survives image model failures, and publishes to Facebook, Instagram and LinkedIn. Three years in, mostly as sole owner. [Live](https://my.neki.io/explore)
 
-### Languages
-![Languages](https://skillicons.dev/icons?i=js,ts,python,java,cpp)
+**Also:** Meta Hacker Cup Round 1 qualifier, and 2,000+ problems solved on LeetCode, Codeforces and CodeChef.
 
-### Frontend
-![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,redux)
-
-### Backend
-![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi)
-
-### Databases
-![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql)
-
-### DevOps / Cloud
-![DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins)
-
-### 🤖 AI / Agentic AI
-| Tool | Purpose |
-|------|---------|
-| **LangGraph** | Stateful multi-agent orchestration graphs |
-| **LangChain** | LLM application framework, chains & tool calling |
-| **RAG Pipelines** | Retrieval-Augmented Generation with vector DBs |
-| **pgvector / FAISS** | Vector search — hybrid keyword + semantic |
-| **LangSmith** | Tracing, evaluation & observability |
-| **MCP** | Model Context Protocol tool integrations |
-| **OpenAI / Claude API** | LLM integrations, structured outputs & tool use |
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 [AI Research Copilot](https://github.com/codeantik/ai-research-copilot) · [Live Demo ↗](https://ai-research-copilot-five.vercel.app)
-> Objective-driven research agent: a LangGraph pipeline (planner → researcher → analyst → quality-check loop → report) where the user's goal steers every node prompt — so an acquisition brief and a partnership brief come out materially different. Streams node-by-node via SSE, Postgres-checkpointed state, grounded follow-up chat.
-
-**Tech:** LangGraph · FastAPI · React · PostgreSQL · Tavily · Docker
-
----
-
-### 🎌 [AI Anime Discovery](https://github.com/codeantik/ai-anime-discovery) · [Live Demo ↗](https://ai-anime-discovery.vercel.app)
-> Semantic anime recommender: offline FAISS index → embed query at request time → MongoDB metadata filters → LLM re-rank to ~12 picks, each with a one-line "why". AniList OAuth personalisation from watch history, LangGraph chat agent, weekly precision@k eval in CI — all on free-tier infrastructure.
-
-**Tech:** Next.js · FastAPI · FAISS · MongoDB · LangGraph · LangSmith
-
----
-
-### 🏘️ [Neki — AI Content Platform](https://my.neki.io/explore) *(Production)*
-> AI content-creation platform for nonprofits. Production LangGraph agent (FastAPI) for multi-org social content generation, pgvector RAG knowledge base with HNSW indexing and hybrid keyword + vector search, Meta Graph API integration, multi-tenant architecture. Sole developer for 2.5+ years.
-
-**Tech:** Next.js · Node.js · Python · LangGraph · PostgreSQL · pgvector · AWS
-
----
-
-### 🪄 [AI Social Content Agent](https://my.neki.io/explore) *(Production)*
-> Multi-org social content generation agent powering Neki. A stateless LangGraph (FastAPI) pipeline that assembles bounded, org-scoped context from a pgvector knowledge base and drafts on-brand posts, with a resilient image-generation fallback ladder (gpt-image-1 → mini → dall-e-3 → dall-e-2 → PIL) and one-click publishing to Facebook, Instagram & LinkedIn via the Meta Graph API. Migrated from a Streamlit prototype to a decoupled Next.js + TanStack Query + FastAPI stack, with Chainlit as an optional debug harness.
-
-**Tech:** LangGraph · FastAPI · Next.js · TanStack Query · pgvector · Meta Graph API
-
----
-
-## 🧩 Competitive Programming
-
-- ✅ Solved **2000+ coding problems** across LeetCode, Codeforces & CodeChef
-- 🏆 **Meta Hacker Cup Round 1 Qualifier**
-- ⚡ [LeetCode — codeantik_099](https://leetcode.com/codeantik_099)
-
----
-
-## 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=codeantik&theme=darkhub&no-frame=true&margin-w=15)](https://github.com/codeantik)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codeantik&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeantik&layout=compact&theme=tokyonight&hide_border=true" alt="langs" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=codeantik&theme=tokyo-night)](https://github.com/codeantik)
-
----
-
-## 🐍 Contribution Snake
-
-![Snake animation](https://raw.githubusercontent.com/codeantik/codeantik/output/github-contribution-grid-snake.svg)
-
----
-
-## 💡 What I Build
-
-```typescript
-const ankit = {
-  name: "Ankit Singh",
-  roles: ["AI Engineer", "Full Stack Developer"],
-  stack: {
-    ai:        ["LangGraph", "LangChain", "RAG", "FAISS", "pgvector", "MCP"],
-    backend:   ["Node.js", "FastAPI", "Express", "PostgreSQL", "MongoDB"],
-    frontend:  ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    infra:     ["AWS", "Docker", "Kubernetes", "CI/CD"],
-  },
-  currentFocus: [
-    "Production agentic AI systems",
-    "Multi-agent orchestration with LangGraph",
-    "RAG & hybrid vector search pipelines",
-    "Scalable full-stack SaaS architectures",
-  ],
-  funFact: "Solved 2000+ CP problems and still thinks in graphs 🧠",
-};
-```
-
----
-
-<p align="center">⭐ From <a href="https://github.com/codeantik">codeantik</a></p>
+</details>

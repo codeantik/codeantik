@@ -1,0 +1,41 @@
+name: Draw a card
+
+# A visitor's click on the card opens an issue titled "Draw a card". This turns the card and closes the issue.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  draw:
+    if: startsWith(github.event.issue.title, 'Draw a card')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Turn the card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch=$(git branch --show-current)
+          # two visitors can draw at once: whoever loses the push starts again from the new page
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin "$branch" && git reset -q --hard "origin/$branch"
+            card=$(python3 .github/scripts/profile.py draw)
+            git commit -qam "chore(profile): draw $card"
+            if git push -q origin "HEAD:$branch"; then
+              gh issue close "$ISSUE" --comment "You drew **$card**. It is now face up for everyone: https://github.com/codeantik"
+              exit 0
+            fi
+            sleep $((attempt * 2))
+          done
+          gh issue comment "$ISSUE" --body "The deck is busy right now. Please try again in a minute."
+          exit 1
